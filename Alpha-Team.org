@@ -1,6 +1,6 @@
 #+TITLE: Deepin Alpha Team
 
-* 成立背景
+* Alpha Team 成立背景
 从单个应用开发到多个应用开发；
 从DE的定制到开发自己的DE；
 从维护几十个包到维护整个软件仓库；
